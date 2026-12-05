@@ -1,5 +1,7 @@
 # 🧭 Decisions
 
+🇬🇧 English · 🇩🇪 [Deutsch](de/decisions.md)
+
 Why OrderFlow is built the way it is: one entry per decision, including what I rejected and why.
 Newest on top.
 

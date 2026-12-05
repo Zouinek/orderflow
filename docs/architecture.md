@@ -1,5 +1,7 @@
 # 🏗️ Architecture
 
+🇬🇧 English · 🇩🇪 [Deutsch](de/architecture.md)
+
 The **target** architecture of OrderFlow. Today only the order service and its database exist.
 Why it looks like this: see [decisions](decisions.md) D2 to D6.
 
