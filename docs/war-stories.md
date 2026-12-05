@@ -1,5 +1,7 @@
 # ⚔️ War Stories
 
+🇬🇧 English · 🇩🇪 [Deutsch](de/war-stories.md)
+
 Things that broke, or that I broke on purpose, while building OrderFlow, and what each one taught me.
 Newest on top. Every `feat`/`fix` commit adds or updates an entry here (enforced by `.githooks/commit-msg`).
 

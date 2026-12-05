@@ -1,5 +1,7 @@
 # OrderFlow
 
+🇬🇧 English · 🇩🇪 [Deutsch](README.de.md)
+
 [![CI](https://github.com/Zouinek/orderflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Zouinek/orderflow/actions/workflows/ci.yml)
 
 **An event-driven order & payment platform built to be broken on purpose.**
