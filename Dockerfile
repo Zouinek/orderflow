@@ -13,6 +13,12 @@ RUN mvn -q -f services/order/pom.xml clean package -DskipTests
 
 # ---- run stage: tiny JRE image, no Maven, no source ----
 FROM eclipse-temurin:25-jre
+
+# patch OS packages with known CVEs (base image lags behind Ubuntu security fixes)
+# remove pebble: unused process manager, not managed by apt, ships with Go stdlib CVEs
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/* \
+    && rm -f /usr/bin/pebble
+
 WORKDIR /app
 
 # non-root user (least privilege; many clusters reject root via Pod Security)
